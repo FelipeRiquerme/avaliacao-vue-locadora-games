@@ -8,11 +8,13 @@
     "build": "run-p type-check \"build-only {@}\" --",
     "preview": "vite preview",
     "build-only": "vite build",
-    "type-check": "vue-tsc --build"
+    "type-check": "vue-tsc --build",
+    "api": "json-server --watch db.json --port 3000"
   },
   "dependencies": {
     "axios": "^1.18.0",
     "bootstrap": "^5.3.8",
+    "bootstrap-icons": "^1.13.1",
     "vue": "^3.5.38",
     "vue-router": "^5.1.0"
   },
